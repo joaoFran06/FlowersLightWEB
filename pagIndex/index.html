@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FlowersLight: natureza que se acende.">
+  <title>FlowersLight</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sansita:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../cssExterno/style.css">
+</head>
+<body>
+  <main class="pagina">
+    <svg class="emblema" viewBox="0 0 400 400" role="img" aria-label="Logo FlowersLight: lâmpada acesa com um botão botânico dentro">
+      <defs>
+        <radialGradient id="brilho">
+          <stop offset="0%" stop-color="#FFD166" stop-opacity="0.95"/>
+          <stop offset="45%" stop-color="#F5A623" stop-opacity="0.45"/>
+          <stop offset="100%" stop-color="#F5A623" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="metal" x1="0" x2="1">
+          <stop offset="0%" stop-color="#4d3b18"/>
+          <stop offset="50%" stop-color="#e0bd6a"/>
+          <stop offset="100%" stop-color="#4d3b18"/>
+        </linearGradient>
+        <path id="arco" d="M50 178 Q200 88 350 178"/>
+        <path id="escama" d="M0 -17 C13 -9 12 8 0 15 C-12 8 -13 -9 0 -17Z"/>
+      </defs>
+
+      <circle cx="200" cy="200" r="196" fill="#000"/>
+      <text class="emblema-nome">
+        <textPath href="#arco" startOffset="50%" text-anchor="middle">FlowersLight</textPath>
+      </text>
+
+      <circle class="halo" cx="200" cy="284" r="108" fill="url(#brilho)"/>
+
+      <rect x="196" y="150" width="8" height="18" fill="#6b5524"/>
+      <rect x="181" y="166" width="38" height="16" rx="5" fill="url(#metal)"/>
+      <rect x="175" y="182" width="50" height="9" rx="4" fill="url(#metal)"/>
+      <rect x="180" y="193" width="40" height="22" rx="3" fill="url(#metal)"/>
+
+      <path d="M180 215 C180 236 138 252 138 286 C138 320 166 345 200 345 C234 345 262 320 262 286 C262 252 220 236 220 215Z"
+            fill="#F5A623" fill-opacity="0.18" stroke="#FFD166" stroke-width="3"/>
+
+      <g fill="#A3C639" stroke="#38501a" stroke-width="2">
+        <use href="#escama" x="182" y="312"/>
+        <use href="#escama" x="200" y="316"/>
+        <use href="#escama" x="218" y="312"/>
+        <use href="#escama" x="170" y="296"/>
+        <use href="#escama" x="190" y="299"/>
+        <use href="#escama" x="210" y="299"/>
+        <use href="#escama" x="230" y="296"/>
+        <use href="#escama" x="178" y="280"/>
+        <use href="#escama" x="200" y="283"/>
+        <use href="#escama" x="222" y="280"/>
+        <use href="#escama" x="189" y="264"/>
+        <use href="#escama" x="211" y="264"/>
+        <use href="#escama" x="200" y="248"/>
+      </g>
+      <ellipse cx="200" cy="330" rx="34" ry="6" fill="#FFD166" opacity="0.8"/>
+    </svg>
+
+    <h1>Flowers<span>Light</span></h1>
+    <p class="frase">Natureza que se acende. Botânica e luz quente em uma estética escura e elegante.</p>
+
+    <ul class="pontos">
+      <li><span aria-hidden="true">🌿</span> Natureza</li>
+      <li><span aria-hidden="true">💡</span> Energia</li>
+      <li><span aria-hidden="true">🖤</span> Elegância</li>
+    </ul>
+
+    <!-- Troque o href pelo seu contato, ex.: https://wa.me/5541999999999 -->
+    <a class="botao" href="#">Entrar em contato</a>
+
+    <footer>&copy; <span id="ano"></span> FlowersLight</footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
