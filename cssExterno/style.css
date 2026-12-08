@@ -2,7 +2,6 @@
   --fundo: #050505;
   --superficie: #141714;
   --borda: #262b25;
-  --verde: #a3c639;
   --verde-claro: #b5d645;
   --ambar: #f5a623;
   --dourado: #ffd166;
@@ -45,7 +44,7 @@ body {
   animation: surgir 0.9s ease both, flutuar 6s ease-in-out 0.9s infinite;
 }
 
-.emblema-nome { font: 800 60px var(--fonte-titulo); fill: var(--verde-claro); }
+.emblema-nome { font: 800 50px var(--fonte-titulo); fill: var(--verde-claro); }
 .halo { animation: pulsar 3.5s ease-in-out infinite; }
 
 h1 {
